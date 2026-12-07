@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="Yafhers Mendoza - Electronic Engineer. FPGA, PCB Design, Embedded Systems">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0a101c"/>
+    <stop offset="0.55" stop-color="#0e1a2e"/>
+    <stop offset="1" stop-color="#08202b"/>
+  </linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1" fill="#6fd8ff" opacity="0.13"/>
+  </pattern>
+  <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#2fa8ff" stop-opacity="0.28"/>
+    <stop offset="1" stop-color="#2fa8ff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#00d9ff"/>
+    <stop offset="1" stop-color="#00d9ff" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<style>
+  .px rect { animation: pop .45s ease-out backwards; }
+  @keyframes pop { from { opacity:0; transform:scale(.4); } to { opacity:1; transform:scale(1); } }
+  .px rect { transform-box: fill-box; transform-origin: center; }
+  .trace { fill:none; stroke:#00d9ff; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; opacity:.55; stroke-dasharray:4 14; animation: flow 5s linear infinite; }
+  .base  { fill:none; stroke:#1d3b52; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+  .via   { fill:#0a101c; stroke:#00d9ff; stroke-width:2; opacity:.8; }
+  @keyframes flow { to { stroke-dashoffset:-180; } }
+  .name { font:700 58px "Segoe UI", "Helvetica Neue", Arial, sans-serif; fill:#ffffff; letter-spacing:.5px; animation: rise .9s ease-out 1.1s backwards; }
+  .role { font:600 19px "Segoe UI", "Helvetica Neue", Arial, sans-serif; fill:#00d9ff; letter-spacing:7px; animation: rise .9s ease-out 1.4s backwards; }
+  .cyc  { font:500 23px "Consolas", "Courier New", monospace; fill:#a9bdd1; opacity:0; animation: cyc 9s ease-in-out infinite; }
+  .c1 { opacity:1; animation-delay:2.2s; }
+  .c2 { animation-delay:5.2s; }
+  .c3 { animation-delay:8.2s; }
+  @keyframes cyc { 0%{opacity:0; transform:translateY(8px);} 5%{opacity:1; transform:translateY(0);} 29%{opacity:1;} 34%{opacity:0; transform:translateY(-6px);} 100%{opacity:0;} }
+  @keyframes rise { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
+  .uline { stroke-dasharray:420; animation: draw 1.2s ease-out 1.8s backwards; }
+  @keyframes draw { from { stroke-dashoffset:420; } to { stroke-dashoffset:0; } }
+</style>
+
+<rect width="1000" height="300" rx="18" fill="url(#bg)"/>
+<rect width="1000" height="300" rx="18" fill="url(#dots)"/>
+
+<!-- PCB traces -->
+<g>
+  <path class="base" d="M0 266 H110 L142 234 H268"/>
+  <path class="trace" d="M0 266 H110 L142 234 H268"/>
+  <circle class="via" cx="268" cy="234" r="5"/>
+
+  <path class="base" d="M1000 44 H890 L858 76 H800"/>
+  <path class="trace" d="M1000 44 H890 L858 76 H800"/>
+  <circle class="via" cx="800" cy="76" r="5"/>
+
+  <path class="base" d="M1000 262 H920 L888 230 H830"/>
+  <path class="trace" d="M1000 262 H920 L888 230 H830" style="animation-duration:6.5s"/>
+  <circle class="via" cx="830" cy="230" r="5"/>
+
+  <path class="base" d="M300 28 H430 L452 50 H600"/>
+  <path class="trace" d="M300 28 H430 L452 50 H600" style="animation-duration:7s"/>
+  <circle class="via" cx="600" cy="50" r="5"/>
+</g>
+
+<!-- Logo -->
+<circle cx="158" cy="148" r="130" fill="url(#halo)"/>
+<g transform="translate(66 74) scale(11)">
+  <g class="px" fill="#f2f7ff" shape-rendering="crispEdges">
+<rect x="3" y="0" width="1" height="1" style="animation-delay:0.286s"/>
+<rect x="4" y="0" width="1" height="1" style="animation-delay:0.298s"/>
+<rect x="13" y="0" width="1" height="1" style="animation-delay:0.406s"/>
+<rect x="14" y="0" width="1" height="1" style="animation-delay:0.418s"/>
+<rect x="2" y="1" width="1" height="1" style="animation-delay:0.319s"/>
+<rect x="5" y="1" width="1" height="1" style="animation-delay:0.355s"/>
+<rect x="12" y="1" width="1" height="1" style="animation-delay:0.439s"/>
+<rect x="15" y="1" width="1" height="1" style="animation-delay:0.475s"/>
+<rect x="2" y="2" width="1" height="1" style="animation-delay:0.364s"/>
+<rect x="6" y="2" width="1" height="1" style="animation-delay:0.412s"/>
+<rect x="11" y="2" width="1" height="1" style="animation-delay:0.472s"/>
+<rect x="15" y="2" width="1" height="1" style="animation-delay:0.52s"/>
+<rect x="2" y="3" width="1" height="1" style="animation-delay:0.409s"/>
+<rect x="7" y="3" width="1" height="1" style="animation-delay:0.469s"/>
+<rect x="8" y="3" width="1" height="1" style="animation-delay:0.481s"/>
+<rect x="9" y="3" width="1" height="1" style="animation-delay:0.493s"/>
+<rect x="10" y="3" width="1" height="1" style="animation-delay:0.505s"/>
+<rect x="15" y="3" width="1" height="1" style="animation-delay:0.565s"/>
+<rect x="2" y="4" width="1" height="1" style="animation-delay:0.454s"/>
+<rect x="15" y="4" width="1" height="1" style="animation-delay:0.61s"/>
+<rect x="0" y="5" width="1" height="1" style="animation-delay:0.475s"/>
+<rect x="1" y="5" width="1" height="1" style="animation-delay:0.487s"/>
+<rect x="2" y="5" width="1" height="1" style="animation-delay:0.499s"/>
+<rect x="3" y="5" width="1" height="1" style="animation-delay:0.511s"/>
+<rect x="4" y="5" width="1" height="1" style="animation-delay:0.523s"/>
+<rect x="5" y="5" width="1" height="1" style="animation-delay:0.535s"/>
+<rect x="6" y="5" width="1" height="1" style="animation-delay:0.547s"/>
+<rect x="7" y="5" width="1" height="1" style="animation-delay:0.559s"/>
+<rect x="8" y="5" width="1" height="1" style="animation-delay:0.571s"/>
+<rect x="9" y="5" width="1" height="1" style="animation-delay:0.583s"/>
+<rect x="10" y="5" width="1" height="1" style="animation-delay:0.595s"/>
+<rect x="11" y="5" width="1" height="1" style="animation-delay:0.607s"/>
+<rect x="12" y="5" width="1" height="1" style="animation-delay:0.619s"/>
+<rect x="13" y="5" width="1" height="1" style="animation-delay:0.631s"/>
+<rect x="14" y="5" width="1" height="1" style="animation-delay:0.643s"/>
+<rect x="15" y="5" width="1" height="1" style="animation-delay:0.655s"/>
+<rect x="16" y="5" width="1" height="1" style="animation-delay:0.667s"/>
+<rect x="1" y="6" width="1" height="1" style="animation-delay:0.532s"/>
+<rect x="4" y="6" width="1" height="1" style="animation-delay:0.568s"/>
+<rect x="5" y="6" width="1" height="1" style="animation-delay:0.58s"/>
+<rect x="6" y="6" width="1" height="1" style="animation-delay:0.592s"/>
+<rect x="7" y="6" width="1" height="1" style="animation-delay:0.604s"/>
+<rect x="8" y="6" width="1" height="1" style="animation-delay:0.616s"/>
+<rect x="11" y="6" width="1" height="1" style="animation-delay:0.652s"/>
+<rect x="12" y="6" width="1" height="1" style="animation-delay:0.664s"/>
+<rect x="13" y="6" width="1" height="1" style="animation-delay:0.676s"/>
+<rect x="14" y="6" width="1" height="1" style="animation-delay:0.688s"/>
+<rect x="15" y="6" width="1" height="1" style="animation-delay:0.7s"/>
+<rect x="16" y="6" width="1" height="1" style="animation-delay:0.712s"/>
+<rect x="1" y="7" width="1" height="1" style="animation-delay:0.577s"/>
+<rect x="5" y="7" width="1" height="1" style="animation-delay:0.625s"/>
+<rect x="6" y="7" width="1" height="1" style="animation-delay:0.637s"/>
+<rect x="7" y="7" width="1" height="1" style="animation-delay:0.649s"/>
+<rect x="12" y="7" width="1" height="1" style="animation-delay:0.709s"/>
+<rect x="13" y="7" width="1" height="1" style="animation-delay:0.721s"/>
+<rect x="14" y="7" width="1" height="1" style="animation-delay:0.733s"/>
+<rect x="16" y="7" width="1" height="1" style="animation-delay:0.757s"/>
+<rect x="1" y="8" width="1" height="1" style="animation-delay:0.622s"/>
+<rect x="16" y="8" width="1" height="1" style="animation-delay:0.802s"/>
+<rect x="1" y="9" width="1" height="1" style="animation-delay:0.667s"/>
+<rect x="16" y="9" width="1" height="1" style="animation-delay:0.847s"/>
+<rect x="2" y="10" width="1" height="1" style="animation-delay:0.724s"/>
+<rect x="15" y="10" width="1" height="1" style="animation-delay:0.88s"/>
+<rect x="3" y="11" width="1" height="1" style="animation-delay:0.781s"/>
+<rect x="14" y="11" width="1" height="1" style="animation-delay:0.913s"/>
+<rect x="4" y="12" width="1" height="1" style="animation-delay:0.838s"/>
+<rect x="5" y="12" width="1" height="1" style="animation-delay:0.85s"/>
+<rect x="6" y="12" width="1" height="1" style="animation-delay:0.862s"/>
+<rect x="7" y="12" width="1" height="1" style="animation-delay:0.874s"/>
+<rect x="8" y="12" width="1" height="1" style="animation-delay:0.886s"/>
+<rect x="9" y="12" width="1" height="1" style="animation-delay:0.898s"/>
+<rect x="10" y="12" width="1" height="1" style="animation-delay:0.91s"/>
+<rect x="11" y="12" width="1" height="1" style="animation-delay:0.922s"/>
+<rect x="12" y="12" width="1" height="1" style="animation-delay:0.934s"/>
+<rect x="13" y="12" width="1" height="1" style="animation-delay:0.946s"/>
+  </g>
+</g>
+
+<!-- Text -->
+<text class="name" x="318" y="142">Yafhers Mendoza</text>
+<line class="uline" x1="320" y1="158" x2="740" y2="158" stroke="url(#line)" stroke-width="3" stroke-linecap="round"/>
+<text class="role" x="320" y="190">ELECTRONIC ENGINEER</text>
+
+<text class="cyc c1" x="320" y="236">FPGA Design</text>
+<text class="cyc c2" x="320" y="236">PCB Design  /  Altium Designer</text>
+<text class="cyc c3" x="320" y="236">Embedded Systems &amp; IoT</text>
+</svg>
