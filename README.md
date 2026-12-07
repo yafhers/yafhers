@@ -1,8 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=200&section=header&text=Yafhers%20Mendoza&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Electronic%20Engineer&descAlignY=58&descSize=20)
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00D9FF&center=true&vCenter=true&width=700&lines=FPGA+Design;PCB+Design+with+Altium+Designer;Embedded+Systems+%26+IoT;Open+to+freelance+projects+worldwide)](https://www.linkedin.com/in/yafhers/)
+<img src="header.svg" alt="Yafhers Mendoza - Electronic Engineer. FPGA, PCB Design, Embedded Systems" width="100%">
 
 📍 Lima, Peru &nbsp;·&nbsp; 🎓 Universidad Nacional de Ingeniería (UNI)
 
@@ -40,9 +38,3 @@ I design custom electronics from schematic to a working prototype: FPGA-based bo
 Have a hardware idea you want to turn into a real board? Let's talk.
 
 📧 **yafhers.mendoza@gmail.com**
-
-<div align="center">
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=100&section=footer)
-
-</div>
