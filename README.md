@@ -1,17 +1,29 @@
-# Hi, I'm Yafhers Mendoza 👋
+<div align="center">
 
-**Electronic Engineer | FPGA · PCB Design · Embedded Systems**
-📍 Lima, Peru · 🎓 Universidad Nacional de Ingeniería (UNI)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=200&section=header&text=Yafhers%20Mendoza&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Electronic%20Engineer&descAlignY=58&descSize=20)
 
-I design custom electronics from schematic to a working prototype: FPGA-based boards, PCBs in Altium Designer, and embedded/IoT systems.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00D9FF&center=true&vCenter=true&width=700&lines=FPGA+Design;PCB+Design+with+Altium+Designer;Embedded+Systems+%26+IoT;Open+to+freelance+projects+worldwide)](https://www.linkedin.com/in/yafhers/)
+
+📍 Lima, Peru &nbsp;·&nbsp; 🎓 Universidad Nacional de Ingeniería (UNI)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yafhers/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yafhers.mendoza@gmail.com)
+
+</div>
 
 ---
 
+## 👋 About me
+
+I design custom electronics from schematic to a working prototype: FPGA-based boards, PCBs in Altium Designer, and embedded/IoT systems.
+
 ## 🛠️ What I do
 
-- **FPGA development:** custom FPGA-based boards and digital design
-- **PCB design:** schematic, layout, manufacturing files and a complete BOM ready to order
-- **Embedded & IoT systems:** microcontroller-based designs with sensors and cellular connectivity
+| | |
+|---|---|
+| ⚡ **FPGA development** | Custom FPGA-based boards and digital design |
+| 🔌 **PCB design** | Schematic, layout, manufacturing files and a complete BOM ready to order |
+| 📡 **Embedded & IoT** | Microcontroller-based designs with sensors and cellular connectivity |
 
 ## 🧰 Tools & technologies
 
@@ -25,7 +37,12 @@ I design custom electronics from schematic to a working prototype: FPGA-based bo
 
 ## 🤝 Work with me
 
-I'm open to freelance engineering projects worldwide.
+Have a hardware idea you want to turn into a real board? Let's talk.
 
-- 📧 yafhers.mendoza@gmail.com
-- 💼 [LinkedIn](https://www.linkedin.com/in/yafhers/)
+📧 **yafhers.mendoza@gmail.com**
+
+<div align="center">
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=100&section=footer)
+
+</div>
