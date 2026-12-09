@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/banner.svg?v=5" alt="Yafhers Mendoza - Electronic Engineer: FPGA, PCB design and embedded systems" width="100%">
+<img src="docs/banner.svg?v=6" alt="Yafhers Mendoza - Electronic Engineer: FPGA, PCB design and embedded systems" width="100%">
 
 <img src="docs/assets/badges.svg?v=5" alt="VHDL, Vivado, Altium, PetaLinux, ESP32, AWS IoT">
 
