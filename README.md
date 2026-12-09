@@ -1,22 +1,18 @@
 <div align="center">
 
-<img src="docs/banner.svg?v=1" alt="Yafhers Mendoza - Electronic Engineer: FPGA, PCB design and embedded systems" width="100%">
-
-<img src="docs/assets/badges.svg?v=1" alt="VHDL, Vivado, Altium, PetaLinux, ESP32, AWS IoT">
+<img src="docs/banner.svg?v=3" alt="Yafhers Mendoza - Electronic Engineer: FPGA, PCB design and embedded systems" width="100%">
 
 </div>
 
 ---
 
-<img src="docs/assets/h-about.svg?v=1" alt="About" width="100%">
+<img src="docs/assets/h-about.svg?v=3" alt="About" width="100%">
 
 I am an electronic engineer from Lima, Peru, graduated from the Universidad Nacional de Ingeniería (UNI). I design the whole chain of an electronic product: the FPGA logic, the board that carries it and the software around it, from the first schematic to a working prototype.
 
 FPGAs are what I enjoy most, and I design boards in Altium Designer for any sector. I take engineering projects for companies and individuals worldwide.
 
-<img src="docs/assets/h-focus.svg?v=1" alt="What I do" width="100%">
-
-<img src="docs/assets/focus.svg?v=1" alt="Three areas of work: FPGA and SoC design, PCB design, and embedded and IoT systems" width="100%">
+<img src="docs/assets/h-focus.svg?v=3" alt="What I do" width="100%">
 
 | Service | What you get |
 | --- | --- |
@@ -26,27 +22,7 @@ FPGAs are what I enjoy most, and I design boards in Altium Designer for any sect
 | **Instrumentation** | Data acquisition and secure data logging for measurement equipment |
 | **Bring-up and prototypes** | Assembly checks, first power-up, debugging and demo designs for a new board |
 
-<img src="docs/assets/h-tech.svg?v=1" alt="Technologies" width="100%">
-
-| Area | Tools and technologies |
-| --- | --- |
-| FPGA and SoC | VHDL, Vivado, Vitis, MicroBlaze, Artix-7, Zynq-7000, PetaLinux, AXI DMA |
-| PCB | Altium Designer, DDR3L, USB-C, Ethernet PHY, FTDI, buck converters, JTAG |
-| Embedded | C, ESP32, cellular modules, LoRa, MQTT, AWS IoT |
-| Software | Python, LabVIEW, App Inventor |
-
-<img src="docs/assets/h-exp.svg?v=1" alt="Experience" width="100%">
-
-- **International Certification Organization (ICO).** Electronic engineer. I design electronic hardware for laboratory measurement equipment.
-- **Lab-STICC, Université Bretagne Sud, France.** Internship in which I designed a QCSP detector in VHDL and validated it in simulation. In my thesis I ran it in real time on a Digilent Eclypse Z7 with PetaLinux, and checked that simulation and hardware match bit for bit.
-- **Cápsula Electrónica, Lima.** I developed two FPGA development boards with this company: Arwing 7 and LandMaster Z7.
-- **Universidad Nacional de Ingeniería (UNI), Lima.** Electronic engineering degree.
-
-<img src="docs/assets/h-training.svg?v=1" alt="Training" width="100%">
-
-- Electronic Design and IPC Standards for Industrial Applications (Altium Designer), MMJ Smart Electronics
-
-<img src="docs/assets/h-featured.svg?v=1" alt="Featured projects" width="100%">
+<img src="docs/assets/h-featured.svg?v=3" alt="Featured projects" width="100%">
 
 | Project | What it is |
 | --- | --- |
@@ -57,7 +33,27 @@ FPGAs are what I enjoy most, and I design boards in Altium Designer for any sect
 
 All my public work is on my [repositories page](https://github.com/yafhers?tab=repositories).
 
-<img src="docs/assets/h-contact.svg?v=1" alt="Contact" width="100%">
+<img src="docs/assets/h-tech.svg?v=3" alt="Technologies" width="100%">
+
+| Area | Tools and technologies |
+| --- | --- |
+| FPGA and SoC | VHDL, Vivado, Vitis, MicroBlaze, Artix-7, Zynq-7000, PetaLinux, AXI DMA |
+| PCB | Altium Designer, DDR3L, USB-C, Ethernet PHY, FTDI, buck converters, JTAG |
+| Embedded | C, ESP32, cellular modules, LoRa, MQTT, AWS IoT |
+| Software | Python, LabVIEW, App Inventor |
+
+<img src="docs/assets/h-exp.svg?v=3" alt="Experience" width="100%">
+
+- **International Certification Organization (ICO).** Electronic engineer. I design electronic hardware for laboratory measurement equipment.
+- **Lab-STICC, Université Bretagne Sud, France.** Internship in which I designed a QCSP detector in VHDL and validated it in simulation. In my thesis I ran it in real time on a Digilent Eclypse Z7 with PetaLinux, and checked that simulation and hardware match bit for bit.
+- **Cápsula Electrónica, Lima.** I developed two FPGA development boards with this company: Arwing 7 and LandMaster Z7.
+- **Universidad Nacional de Ingeniería (UNI), Lima.** Electronic engineering degree.
+
+<img src="docs/assets/h-training.svg?v=3" alt="Training" width="100%">
+
+- Electronic Design and IPC Standards for Industrial Applications (Altium Designer), MMJ Smart Electronics
+
+<img src="docs/assets/h-contact.svg?v=3" alt="Contact" width="100%">
 
 Do you have a hardware idea you want to turn into a real board? Let us talk.
 
