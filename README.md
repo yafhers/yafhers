@@ -1,40 +1,73 @@
 <div align="center">
 
-<img src="header.svg" alt="Yafhers Mendoza - Electronic Engineer. FPGA, PCB Design, Embedded Systems" width="100%">
+<img src="docs/banner.svg?v=1" alt="Yafhers Mendoza - Electronic Engineer: FPGA, PCB design and embedded systems" width="100%">
 
-📍 Lima, Peru &nbsp;·&nbsp; 🎓 Universidad Nacional de Ingeniería (UNI)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yafhers/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yafhers.mendoza@gmail.com)
+<img src="docs/assets/badges.svg?v=1" alt="VHDL, Vivado, Altium, PetaLinux, ESP32, AWS IoT">
 
 </div>
 
 ---
 
-## 👋 About me
+<img src="docs/assets/h-about.svg?v=1" alt="About" width="100%">
 
-I design custom electronics from schematic to a working prototype: FPGA-based boards, PCBs in Altium Designer, and embedded/IoT systems.
+I am an electronic engineer from Lima, Peru, graduated from the Universidad Nacional de Ingeniería (UNI). I design the whole chain of an electronic product: the FPGA logic, the board that carries it and the software around it, from the first schematic to a working prototype.
 
-## 🛠️ What I do
+FPGAs are what I enjoy most, and I design boards in Altium Designer for any sector. I take engineering projects for companies and individuals worldwide.
 
-| | |
-|---|---|
-| ⚡ **FPGA development** | Custom FPGA-based boards and digital design |
-| 🔌 **PCB design** | Schematic, layout, manufacturing files and a complete BOM ready to order |
-| 📡 **Embedded & IoT** | Microcontroller-based designs with sensors and cellular connectivity |
+<img src="docs/assets/h-focus.svg?v=1" alt="What I do" width="100%">
 
-## 🧰 Tools & technologies
+<img src="docs/assets/focus.svg?v=1" alt="Three areas of work: FPGA and SoC design, PCB design, and embedded and IoT systems" width="100%">
 
-![Altium Designer](https://img.shields.io/badge/Altium_Designer-A5915F?style=for-the-badge)
-![FPGA](https://img.shields.io/badge/FPGA-0A66C2?style=for-the-badge)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge)
+| Service | What you get |
+| --- | --- |
+| **FPGA and SoC design** | VHDL designs for AMD Artix-7 and Zynq-7000, with simulation and bit-exact checks against a software model. MicroBlaze and Vitis software. PetaLinux systems with DMA data paths |
+| **PCB design** | Boards in Altium Designer from schematic to manufacturing files: multilayer layouts with DDR3L, USB-C, Ethernet and switching power supplies. A bill of materials with LCSC part numbers, checked against each footprint |
+| **Embedded and IoT** | Firmware for ESP32 and cellular modules, LoRa links, MQTT and AWS IoT, and phone apps to control them |
+| **Instrumentation** | Data acquisition and secure data logging for measurement equipment |
+| **Bring-up and prototypes** | Assembly checks, first power-up, debugging and demo designs for a new board |
 
-## 📜 Training
+<img src="docs/assets/h-tech.svg?v=1" alt="Technologies" width="100%">
+
+| Area | Tools and technologies |
+| --- | --- |
+| FPGA and SoC | VHDL, Vivado, Vitis, MicroBlaze, Artix-7, Zynq-7000, PetaLinux, AXI DMA |
+| PCB | Altium Designer, DDR3L, USB-C, Ethernet PHY, FTDI, buck converters, JTAG |
+| Embedded | C, ESP32, cellular modules, LoRa, MQTT, AWS IoT |
+| Software | Python, LabVIEW, App Inventor |
+
+<img src="docs/assets/h-exp.svg?v=1" alt="Experience" width="100%">
+
+- **International Certification Organization (ICO).** Electronic engineer. I design electronic hardware for laboratory measurement equipment.
+- **Lab-STICC, Université Bretagne Sud, France.** Internship in which I designed a QCSP detector in VHDL and validated it in simulation. In my thesis I ran it in real time on a Digilent Eclypse Z7 with PetaLinux, and checked that simulation and hardware match bit for bit.
+- **Cápsula Electrónica, Lima.** I developed two FPGA development boards with this company: Arwing 7 and LandMaster Z7.
+- **Universidad Nacional de Ingeniería (UNI), Lima.** Electronic engineering degree.
+
+<img src="docs/assets/h-training.svg?v=1" alt="Training" width="100%">
 
 - Electronic Design and IPC Standards for Industrial Applications (Altium Designer), MMJ Smart Electronics
 
-## 🤝 Work with me
+<img src="docs/assets/h-featured.svg?v=1" alt="Featured projects" width="100%">
 
-Have a hardware idea you want to turn into a real board? Let's talk.
+| Project | What it is |
+| --- | --- |
+| [**Arwing 7**](https://github.com/yafhers/Arwing7_Artix7_DevBoard) | Artix-7 FPGA development board with DDR3L, USB-C programming, sensors and a 40-pin header. Designed with Cápsula Electrónica |
+| [**LandMaster Z7**](https://github.com/yafhers/Zynq7000_XC7Z010_DevBoard) | Zynq-7000 development board with DDR3L, Gigabit Ethernet and USB host. Prototype under validation |
+| [**Supraharmonics STFT Analyzer**](https://github.com/yafhers/Supraharmonics_STFT_Analyzer) | Measurement of supraharmonics in the power grid on an Eclypse Z7, with PetaLinux and DMA |
+| [**LoRa Irrigation**](https://github.com/yafhers/LoRa_Irrigation_E220) | Remote irrigation control over LoRa with ESP32 and E220 modules, and a phone app |
 
-📧 **yafhers.mendoza@gmail.com**
+All my public work is on my [repositories page](https://github.com/yafhers?tab=repositories).
+
+<img src="docs/assets/h-contact.svg?v=1" alt="Contact" width="100%">
+
+Do you have a hardware idea you want to turn into a real board? Let us talk.
+
+- Email: [yafhers.mendoza@gmail.com](mailto:yafhers.mendoza@gmail.com)
+- LinkedIn: [linkedin.com/in/yafhers](https://www.linkedin.com/in/yafhers/)
+
+---
+
+<div align="center">
+
+Made by **Yafhers Mendoza** · Electronic Engineer · FPGA · PCB Design · Embedded Systems
+
+</div>
